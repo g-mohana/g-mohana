@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mohana Gopal
 
-<!--
-**g-mohana/g-mohana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Technical Project Manager and Scrum Master who works on software and product development projects and recently in cybersecurity related projects.
 
-Here are some ideas to get you started:
+I share practical checklists and templates that help security projects stay clear, on track and easy to explain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here
+
+- **Security Project Kickoff Checklist:** the questions to settle before a security project begins
+
+## Certifications
+
+PMP, PMI-ACP, PMI-CPMAI, CySA+
+
+## Get in touch
+
+LinkedIn: [https://www.linkedin.com/in/mohana-gopal/]
