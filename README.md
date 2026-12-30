@@ -14,4 +14,4 @@ PMP, PMI-ACP, PMI-CPMAI, CySA+
 
 ## Get in touch
 
-LinkedIn: [https://www.linkedin.com/in/mohana-gopal/]
+LinkedIn: [Let's Connect](https://www.linkedin.com/in/mohana-gopal/)
